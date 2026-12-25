@@ -2,9 +2,10 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.trustfirm/trustfirm",
   "title": "TrustFirm — entreprises à démarcher en France et au Royaume-Uni",
-  "description": "Prospection B2B France et Royaume-Uni : entreprises nouvelles, liste du jour, suivi des prospects.",
-  "version": "0.11.0",
+  "description": "Prospection B2B en Europe (France, Royaume-Uni) : entreprises nouvelles, liste du jour, suivi.",
+  "version": "0.11.1",
   "websiteUrl": "https://trustfirm.io",
+  "repository": { "url": "https://github.com/trustfirm-io/trustfirm-mcp", "source": "github" },
   "icons": [
     { "src": "https://trustfirm.io/mcp-icon.png", "mimeType": "image/png", "sizes": ["512x512"] }
   ],
