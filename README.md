@@ -2,7 +2,7 @@
 
 **Find companies to prospect in Europe, today in France and the United Kingdom, with the business contact details they publish, and follow your prospects towards the meeting.**
 
-TrustFirm is a B2B prospecting tool that starts from companies that were just created or just changed (new company, move, new branch, public contract won). This repository documents its hosted [Model Context Protocol](https://modelcontextprotocol.io) server, so you can use TrustFirm from Claude, ChatGPT, Claude Code, Cursor or any MCP client. There is nothing to install: the server is remote.
+TrustFirm is a B2B prospecting tool that starts from companies that were just created or just changed (new company, move, new branch, public contract won). This repository documents its hosted [Model Context Protocol](https://modelcontextprotocol.io) server, so you can use TrustFirm from Claude, Claude Code or any MCP client that supports remote servers with OAuth. There is nothing to install: the server is remote.
 
 | | |
 |---|---|
@@ -23,7 +23,7 @@ TrustFirm is a B2B prospecting tool that starts from companies that were just cr
 claude mcp add --transport http trustfirm https://mcp.trustfirm.io/account
 ```
 
-**Cursor, VS Code and other clients** (`mcp.json`)
+**Other clients** (`mcp.json` or equivalent)
 
 ```json
 {
