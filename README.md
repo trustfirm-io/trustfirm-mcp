@@ -44,7 +44,7 @@ No API key is pasted anywhere: you sign in to TrustFirm in your browser and appr
 
 ## What an answer looks like
 
-The free preview (`preview_leads`, no account) for software companies created in Gironde in November 2026 starts like this. The count is the real answer; company names are replaced here.
+The free preview (`preview_leads`, no account) for software companies created in Gironde in November 2026 starts like this. The counts are the real answer, translated here from French; company names are replaced.
 
 ```text
 About 140 companies created in 2026-11 (department 33), 135 of them with no website detected.
