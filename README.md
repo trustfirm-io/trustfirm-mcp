@@ -4,10 +4,13 @@
 
 TrustFirm is a B2B prospecting tool that starts from companies that were just created or just changed (new company, move, new branch, public contract won). This repository documents its hosted [Model Context Protocol](https://modelcontextprotocol.io) server, so you can use TrustFirm from Claude, Claude Code or any MCP client that supports remote servers with OAuth. There is nothing to install: the server is remote.
 
+![A chat where the assistant quotes a search for free, then adds ten companies to the prospect list](assets/ask-in-a-chat.png)
+
 | | |
 |---|---|
 | Server (with account, OAuth 2.0) | `https://mcp.trustfirm.io/account` |
 | Server (free preview, no account) | `https://mcp.trustfirm.io` |
+| Server for ChatGPT (with account, OAuth 2.0) | `https://mcp.trustfirm.io/chatgpt` |
 | Official MCP registry name | `io.trustfirm/trustfirm` |
 | Website | https://trustfirm.io |
 | Documentation | https://docs.trustfirm.io |
@@ -23,6 +26,8 @@ TrustFirm is a B2B prospecting tool that starts from companies that were just cr
 claude mcp add --transport http trustfirm https://mcp.trustfirm.io/account
 ```
 
+**ChatGPT** (custom connector, developer mode): add a connector with the address `https://mcp.trustfirm.io/chatgpt`, then sign in to your TrustFirm account and approve the access. This address needs an existing TrustFirm account (free plan included).
+
 **Other clients** (`mcp.json` or equivalent)
 
 ```json
@@ -36,6 +41,22 @@ claude mcp add --transport http trustfirm https://mcp.trustfirm.io/account
 No API key is pasted anywhere: you sign in to TrustFirm in your browser and approve the access. You can revoke it at any time in the application (API keys).
 
 **Try it without an account**: point your client to `https://mcp.trustfirm.io` and ask for a preview of the companies created last month in a French department.
+
+## What an answer looks like
+
+The free preview (`preview_leads`, no account) for software companies created in Gironde in November 2026 starts like this. The count is the real answer; company names are replaced here.
+
+```text
+About 140 companies created in 2026-11 (department 33), 135 of them with no website detected.
+- [Company name] (SIREN 000000000), BORDEAUX, activity 62.01Z
+- [Company name] (SIREN 000000000), MERIGNAC, activity 62.10Y
+- [Company name] (SIREN 000000000), PESSAC, activity 62.90Y
+… 20 lines in all, always the same 20 for the same search
+
+Full list, signals and export: https://trustfirm.io/app/
+```
+
+With an account, `quote` gives the total and the exact price for free, and nothing is charged before you say so.
 
 ## What you can ask
 
